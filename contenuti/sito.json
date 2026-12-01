@@ -1,0 +1,823 @@
+{
+  "_leggimi": [
+    "QUESTO È L'UNICO FILE DA MODIFICARE PER CAMBIARE TESTI, CONTATTI, ORARI E FOTO.",
+    "Cambiate solo il testo tra le virgolette. Non cancellate virgole, parentesi o due punti.",
+    "Le virgolette dentro un testo vanno scritte così: « » oppure “ ”.",
+    "Ogni testo c'è in tre lingue: it (italiano), en (inglese), fr (francese).",
+    "FOTO: mettete il file in assets/img/foto/ e scrivete il nome del file in foto → file. Se file è vuoto, sul sito compare il riquadro FOTO DA INSERIRE."
+  ],
+
+  "studio": {
+    "nome": "StudioVela49",
+    "titolare": "Ing. Natale Lombardo",
+    "ragioneSociale": "StudioVela49 – Ing. Natale Lombardo",
+    "partitaIva": "10354130014",
+    "iscrizioneOrdine": "11863T",
+    "fondazione": "2010",
+    "telefono": "+393392709272",
+    "telefonoVisibile": "339 270 9272",
+    "whatsapp": "393392709272",
+    "email": "info@studiovela49.it",
+    "indirizzo": { "via": "Via V. Vela, 49", "cap": "10128", "citta": "Torino", "provincia": "TO" }
+  },
+
+  "orari": [
+    { "giorni": { "it": "Dal lunedì al venerdì", "en": "Monday to Friday", "fr": "Du lundi au vendredi" }, "codici": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "fasce": ["09:00-13:00", "14:30-18:30"] },
+    { "giorni": { "it": "Sabato", "en": "Saturday", "fr": "Samedi" }, "codici": ["Saturday"], "fasce": [] }
+  ],
+
+  "foto": {
+    "studio": {
+      "file": "",
+      "forma": "orizzontale",
+      "daInserire": "Lo studio di Via Vela 49: la scrivania, l'ingresso o il portone con il numero civico. Orizzontale, almeno 1600 × 1100 px.",
+      "alt": { "it": "Lo studio in Via V. Vela 49 a Torino", "en": "The practice at Via V. Vela 49, Turin", "fr": "Le cabinet, Via V. Vela 49 à Turin" }
+    },
+    "ingegnere": {
+      "file": "",
+      "forma": "verticale",
+      "daInserire": "Ritratto dell'ing. Lombardo in studio, luce naturale, sfondo semplice. Verticale, almeno 1200 × 1500 px.",
+      "alt": { "it": "L'ing. Natale Lombardo nel suo studio", "en": "Natale Lombardo in his office", "fr": "Natale Lombardo dans son cabinet" }
+    },
+    "sopralluogo": {
+      "file": "",
+      "forma": "orizzontale",
+      "daInserire": "L'ingegnere durante un sopralluogo: mentre misura, controlla una caldaia o un serramento. Senza volti di clienti. Orizzontale, almeno 1600 × 1100 px.",
+      "alt": { "it": "L'ing. Lombardo durante un sopralluogo", "en": "Natale Lombardo during a site inspection", "fr": "Natale Lombardo pendant une visite sur place" }
+    },
+    "lavoro": {
+      "file": "",
+      "forma": "verticale",
+      "daInserire": "Un edificio o un impianto solare seguito dallo studio, con il permesso del proprietario. Verticale, almeno 1200 × 1500 px.",
+      "alt": { "it": "Un impianto seguito dallo studio", "en": "A system the practice worked on", "fr": "Une installation suivie par le cabinet" }
+    },
+    "ritrattoPiccolo": {
+      "file": "ing-natale-lombardo-280.jpg",
+      "forma": "quadrata",
+      "daInserire": "",
+      "alt": { "it": "Ritratto dell'ing. Natale Lombardo", "en": "Portrait of Natale Lombardo", "fr": "Portrait de Natale Lombardo" }
+    }
+  },
+
+  "it": {
+    "pagine": {
+      "home": { "percorso": "", "menu": "Home", "titolo": "StudioVela49 – Ing. Natale Lombardo | APE e diagnosi energetiche a Torino", "descrizione": "Studio di ingegneria in Via V. Vela 49 a Torino: certificazioni energetiche (APE), diagnosi energetiche, impianti solari, detrazioni fiscali, condomini e studi tecnici." },
+      "servizi": { "percorso": "servizi/", "menu": "Servizi", "titolo": "Servizi | StudioVela49, ingegneria energetica a Torino", "descrizione": "APE, diagnosi energetiche, impianti solari, pratiche per le detrazioni, assistenza agli amministratori di condominio e consulenza per studi tecnici a Torino." },
+      "ape": { "percorso": "servizi/certificazione-energetica-ape/", "menu": "Certificazione energetica (APE)", "titolo": "Certificazione energetica (APE) a Torino | StudioVela49", "descrizione": "Vi serve l'APE per vendere o affittare casa? Veniamo a fare il sopralluogo e ve lo consegniamo. Certificatori iscritti all'elenco della Regione Piemonte." },
+      "diagnosi": { "percorso": "servizi/diagnosi-energetica/", "menu": "Diagnosi energetica", "titolo": "Diagnosi energetica di case e aziende a Torino | StudioVela49", "descrizione": "Calcoliamo quanto consuma davvero la vostra casa o azienda e quali interventi conviene fare, con l'analisi di costi e benefici." },
+      "solare": { "percorso": "servizi/impianti-solari/", "menu": "Impianti solari", "titolo": "Impianti fotovoltaici e solari termici a Torino | StudioVela49", "descrizione": "Fattibilità tecnica ed economica, scelta dell'impianto, pratiche e incentivi. Pratiche con l'Agenzia delle Dogane per impianti oltre 20 kWp." },
+      "bonus": { "percorso": "servizi/detrazioni-fiscali/", "menu": "Detrazioni fiscali", "titolo": "Detrazioni fiscali per i lavori in casa a Torino | StudioVela49", "descrizione": "Seguiamo la pratica per le detrazioni: scelta dell'intervento, confronto delle offerte delle ditte, documentazione tecnica e APE dopo i lavori." },
+      "condominio": { "percorso": "servizi/amministratori-di-condominio/", "menu": "Amministratori di condominio", "titolo": "Assistenza tecnica agli amministratori di condominio | StudioVela49", "descrizione": "Un riferimento unico per gli aspetti tecnici del condominio: risparmio energetico, contabilizzazione del calore, assemblee, offerte delle ditte." },
+      "studi": { "percorso": "servizi/consulenza-studi-tecnici/", "menu": "Per studi tecnici", "titolo": "Consulenza energetica per studi tecnici | StudioVela49", "descrizione": "Collaboriamo con studi tecnici e professionisti: progettazione sostenibile, bandi, rilievi, catasto, Legge 10, pratiche doganali per il fotovoltaico." },
+      "chiSiamo": { "percorso": "chi-siamo/", "menu": "Chi siamo", "titolo": "Chi siamo: l'ing. Natale Lombardo | StudioVela49 Torino", "descrizione": "StudioVela49 è lo studio dell'ing. Natale Lombardo, ingegnere civile del Politecnico di Torino, iscritto all'Ordine degli Ingegneri di Torino (n. 11863T)." },
+      "contatti": { "percorso": "contatti/", "menu": "Contatti", "titolo": "Contatti e orari | StudioVela49, Via V. Vela 49 Torino", "descrizione": "Telefono e WhatsApp 339 270 9272, email info@studiovela49.it. Via V. Vela 49, Torino. Dal lunedì al venerdì 9:00–13:00 e 14:30–18:30." },
+      "privacy": { "percorso": "privacy/", "menu": "Privacy", "titolo": "Informativa privacy | StudioVela49", "descrizione": "Come StudioVela49 tratta i dati personali di chi lo contatta per telefono, WhatsApp o email." },
+      "cookie": { "percorso": "cookie/", "menu": "Cookie", "titolo": "Cookie | StudioVela49", "descrizione": "Il sito di StudioVela49 non usa cookie." },
+      "errore": { "percorso": "404.html", "menu": "Pagina non trovata", "titolo": "Pagina non trovata | StudioVela49", "descrizione": "La pagina che cercate non esiste." }
+    },
+
+    "ui": {
+      "salta": "Vai al contenuto",
+      "menu": "Menu",
+      "navPrincipale": "Navigazione principale",
+      "lingua": "Lingua",
+      "briciole": "Siete qui",
+      "chiama": "Chiama",
+      "whatsapp": "WhatsApp",
+      "email": "Email",
+      "scriviWhatsapp": "Scriveteci su WhatsApp",
+      "whatsappMessaggio": "Buongiorno, vi scrivo dal sito di StudioVela49.",
+      "telefono": "Telefono",
+      "orari": "Orari",
+      "chiuso": "chiuso",
+      "indirizzo": "Indirizzo",
+      "apriMappa": "Apri in Google Maps",
+      "piva": "P. IVA",
+      "iscrizione": "Ordine degli Ingegneri della Provincia di Torino, n. {iscrizione}",
+      "nuovaFinestra": "si apre in una nuova finestra",
+      "contattoRapido": "Contatto rapido",
+      "fotoDaInserire": "Foto da inserire",
+      "tuttiServizi": "Tutti i servizi",
+      "vaiServizio": "Leggi",
+      "domande": "Domande frequenti",
+      "piedeServizi": "Servizi",
+      "piedeStudio": "Lo studio",
+      "piedeContatti": "Contatti"
+    },
+
+    "contattiFinale": {
+      "titolo": "Per parlarne con noi",
+      "testo": "Il modo più veloce è una telefonata o un messaggio su WhatsApp al 339 270 9272. Se preferite, scriveteci una email."
+    },
+
+    "esempio": {
+      "titolo": "APE o diagnosi? Un esempio",
+      "testo": "Prendete due appartamenti uguali, di 70 m², allo stesso piano dello stesso palazzo. Nel primo vive una coppia di pensionati che soffre il freddo e sta in casa quasi tutto il giorno. Nel secondo vive un ragazzo che lavora e torna solo la sera.",
+      "colonne": ["", "APE", "Diagnosi energetica"],
+      "righe": [
+        ["Riscaldamento", "acceso 24 ore su 24 per tutta la stagione, come prevede la norma, per entrambi", "le ore in cui è davvero acceso in ciascun appartamento"],
+        ["Acqua calda", "calcolata sui metri quadri", "calcolata su chi ci abita"],
+        ["Risultato", "stessa classe energetica per i due appartamenti", "consumi molto diversi"]
+      ],
+      "conclusione": "L'APE serve a confrontare gli edifici tra loro ed è obbligatorio per vendere o affittare. La diagnosi serve a decidere quali lavori fare: per questo, prima di una riqualificazione energetica, vi consigliamo sempre di farla."
+    },
+
+    "home": {
+      "riga": "Studio di ingegneria · Via V. Vela 49, Torino",
+      "titolo": "Certificazioni e diagnosi energetiche a Torino",
+      "testo": "Siamo lo studio dell'ing. Natale Lombardo. Dal 2010 facciamo certificazioni energetiche (APE), diagnosi energetiche, consulenze per impianti solari e pratiche per le detrazioni fiscali. Lavoriamo per privati, amministratori di condominio e studi tecnici.",
+      "serviziTitolo": "Di cosa ci occupiamo",
+      "sopralluogo": {
+        "titolo": "Il sopralluogo lo facciamo sempre",
+        "testi": [
+          "Non redigiamo certificati senza essere venuti a vedere l'immobile. È una regola che lo studio si è dato dall'inizio.",
+          "Sul posto rileviamo le caratteristiche della casa e dell'impianto e vi chiediamo come la usate. Così il documento ha un fondamento tecnico e vi dice anche cosa si può migliorare."
+        ]
+      },
+      "chi": {
+        "titolo": "Chi c'è dietro lo studio",
+        "testo": "L'ing. Natale Lombardo, ingegnere civile laureato al Politecnico di Torino. Prima di aprire lo studio ha lavorato tre anni in Onleco, società di consulenza e ricerca nata nell'incubatore del Politecnico, su certificazioni, diagnosi e impianti a fonti rinnovabili.",
+        "link": "Leggete la sua storia"
+      }
+    },
+
+    "servizi": {
+      "titolo": "Servizi",
+      "testo": "Cosa fa lo studio, diviso tra chi ha una casa da certificare o da migliorare e chi gestisce edifici o progetti.",
+      "gruppoPrivati": "Per chi ha una casa o un'azienda",
+      "gruppoProfessionisti": "Per amministratori e studi tecnici",
+      "altriTitolo": "Con i nostri collaboratori",
+      "altriTesto": "Con collaboratori esterni seguiamo anche consulenze catastali, rilievi planovolumetrici e linee vita (dispositivi anticaduta per i tetti)."
+    },
+
+    "ape": {
+      "riassunto": "Vi serve per vendere, affittare o dopo una ristrutturazione. Lo facciamo sempre dopo un sopralluogo.",
+      "titolo": "Certificazione energetica (APE)",
+      "testo": "Vi serve l'APE per vendere o affittare casa? Veniamo a fare il sopralluogo, raccogliamo i dati dell'immobile e ve lo consegniamo. L'attestato vale fino a dieci anni.",
+      "quandoTitolo": "Quando è obbligatorio",
+      "quando": [
+        ["Vendita", "L'attestato va allegato al contratto di compravendita. Se ne occupa chi vende."],
+        ["Affitto", "Il proprietario lo mette a disposizione dell'inquilino e gliene consegna una copia."],
+        ["Nuova costruzione", "Ogni edificio nuovo deve avere il suo attestato."],
+        ["Ristrutturazione", "Dopo i lavori che cambiano le prestazioni energetiche dell'edificio o dell'impianto, l'attestato va rifatto."]
+      ],
+      "sopralluogoTitolo": "Senza sopralluogo non lo facciamo",
+      "sopralluogoTesto": "Lo studio lavora con certificatori iscritti all'elenco della Regione Piemonte, che vengono sempre a vedere l'immobile. Un attestato fatto a distanza rischia di riportare dati sbagliati e non vi aiuta a capire come migliorare la casa.",
+      "contieneTitolo": "Cosa trovate nell'attestato",
+      "contieneTesto": "La classe energetica dell'immobile, da A4 (la migliore) a G, e alcune indicazioni per migliorarla. Se state pensando a dei lavori, sono un buon punto di partenza.",
+      "domande": [
+        { "d": "Per quanto tempo vale l'APE?", "r": "Fino a dieci anni dal rilascio. Va aggiornato prima se fate lavori che cambiano le prestazioni energetiche dell'edificio o dell'impianto." },
+        { "d": "Chi può fare l'APE?", "r": "Un certificatore energetico iscritto all'elenco regionale. Lo studio lavora con certificatori iscritti all'elenco della Regione Piemonte." },
+        { "d": "L'APE e la diagnosi energetica sono la stessa cosa?", "r": "No. L'APE calcola i consumi con un uso standard, uguale per tutti, così gli edifici si possono confrontare. La diagnosi calcola i consumi reali e vi dice quali interventi convengono." }
+      ],
+      "contattoTesto": "Per un APE chiamateci o scriveteci su WhatsApp: diteci dove si trova l'immobile e a cosa vi serve l'attestato, e fissiamo il sopralluogo."
+    },
+
+    "diagnosi": {
+      "riassunto": "Calcoliamo quanto consuma davvero la vostra casa o azienda e quali interventi conviene fare.",
+      "titolo": "Diagnosi energetica",
+      "testo": "La diagnosi calcola quanto consuma davvero la vostra casa o la vostra azienda, in base a come la usate. Si fa prima dei lavori, per capire quali convengono.",
+      "comeTitolo": "Come la facciamo",
+      "come": [
+        ["Sopralluogo e intervista", "Veniamo da voi, guardiamo l'edificio e gli impianti e vi chiediamo come vivete gli spazi."],
+        ["Punti deboli", "Individuiamo dove si perde energia, nell'edificio e negli impianti."],
+        ["Simulazioni", "Calcoliamo l'effetto dei possibili interventi prima che spendiate qualcosa."],
+        ["Costi e benefici", "Per ogni intervento vi diciamo quanto costa e quanto vi fa risparmiare. Poi decidete voi."]
+      ],
+      "aziendeTitolo": "Anche per le aziende",
+      "aziendeTesto": "Due aziende delle stesse dimensioni possono consumare in modo molto diverso: basta che in una ci siano macchinari che scaldano l'ambiente o lavorazioni che chiedono condizioni particolari.",
+      "citazione": "Il risparmio energetico va inteso come un percorso la cui lunghezza sono i costi. Una buona diagnosi energetica è la segnaletica che indica il tragitto meno tortuoso.",
+      "contattoTesto": "Per una diagnosi chiamateci o scriveteci su WhatsApp: raccontateci com'è la casa o l'azienda e cosa vorreste migliorare."
+    },
+
+    "solare": {
+      "riassunto": "Valutiamo se un impianto fotovoltaico o solare termico conviene e seguiamo le pratiche.",
+      "titolo": "Impianti solari",
+      "testo": "Fotovoltaico per produrre elettricità, solare termico per l'acqua calda. Vi aiutiamo a capire se l'impianto conviene e quale scegliere, poi seguiamo le pratiche.",
+      "dato": "In Italia ogni metro quadro riceve dal sole tra 1.100 e 1.600 kWh di energia all'anno.",
+      "fasiTitolo": "Come vi seguiamo",
+      "fasi": [
+        ["Fattibilità", "Valutiamo se l'impianto si può fare e se conviene, partendo dai vostri consumi."],
+        ["Scelta dell'impianto", "Fotovoltaico, solare termico o tutti e due: vi diciamo cosa ha senso per voi."],
+        ["Pratiche", "Prepariamo le pratiche per l'installazione e per l'esercizio dell'impianto."],
+        ["Incentivi", "Vi diciamo quali incentivi ci sono in quel momento e prepariamo la richiesta."]
+      ],
+      "doganeTitolo": "Impianti fotovoltaici oltre 20 kWp",
+      "doganeTesto": "Gli impianti più grandi hanno degli obblighi con l'Agenzia delle Dogane. Ce ne occupiamo noi:",
+      "dogane": ["denuncia di officina elettrica", "dichiarazione annuale di produzione", "tenuta dei registri", "verifica e recupero delle accise pagate e non dovute"],
+      "contattoTesto": "Per un impianto solare chiamateci o scriveteci su WhatsApp: diteci dove si trova l'edificio e che tetto ha."
+    },
+
+    "bonus": {
+      "riassunto": "Seguiamo la pratica per le detrazioni, dalla scelta dell'intervento all'APE dopo i lavori.",
+      "titolo": "Detrazioni fiscali per i lavori in casa",
+      "testo": "Le detrazioni per i lavori in casa cambiano spesso: percentuali, limiti e scadenze non restano uguali da un anno all'altro. Per questo partiamo dal vostro caso e verifichiamo cosa vale in quel momento.",
+      "cosaTitolo": "Cosa facciamo",
+      "cosa": [
+        ["Scelta dell'intervento", "Vi aiutiamo a capire quali lavori conviene fare."],
+        ["Offerte delle ditte", "Leggiamo le offerte che avete ricevuto e vi diciamo quale è la migliore dal punto di vista tecnico."],
+        ["Pratica", "Prepariamo la documentazione tecnica per chiedere la detrazione."],
+        ["APE dopo i lavori", "Quando è richiesto, redigiamo l'attestato a fine intervento."]
+      ],
+      "parcellaTitolo": "Anche il tecnico può rientrare nella detrazione",
+      "parcellaTesto": "Di solito le spese per le prestazioni professionali necessarie ai lavori e alla certificazione sono detraibili anche loro. Lo verifichiamo per la vostra pratica.",
+      "consiglio": "Chiamateci prima di iniziare i lavori: alcune pratiche vanno impostate prima, non dopo.",
+      "contattoTesto": "Per le detrazioni chiamateci o scriveteci su WhatsApp: diteci che lavori volete fare e dove si trova l'immobile."
+    },
+
+    "condominio": {
+      "riassunto": "Seguiamo gli aspetti tecnici del condominio per l'amministratore, anche in assemblea.",
+      "titolo": "Assistenza agli amministratori di condominio",
+      "testo": "Per l'amministratore siamo un riferimento unico per tutto ciò che è tecnico nel condominio. Con una telefonata o un incontro sapete a che punto sono i lavori e cosa c'è da decidere.",
+      "schema": ["Amministratore", "StudioVela49", "Ditte e assemblea"],
+      "cosaTitolo": "Di cosa ci occupiamo",
+      "cosa": [
+        ["Risparmio energetico", "Valutiamo gli interventi sull'edificio e sugli impianti comuni."],
+        ["Contabilizzazione del calore", "Vi seguiamo sulla ripartizione dei consumi di riscaldamento."],
+        ["Assemblee", "Partecipiamo all'assemblea e spieghiamo ai condòmini gli aspetti tecnici."],
+        ["Offerte delle ditte", "Raccogliamo le proposte delle ditte e aiutiamo l'assemblea a scegliere."],
+        ["Rapporti con le ditte", "Facciamo da tramite tra amministratore e ditte durante i lavori."]
+      ],
+      "nota": "Quando si guarda solo al ribasso, è l'organizzazione a fare la differenza tra un lavoro fatto bene e le brutte sorprese.",
+      "contattoTesto": "Se amministrate dei condomini, chiamateci o scriveteci su WhatsApp e fissiamo un incontro."
+    },
+
+    "studi": {
+      "riassunto": "Collaboriamo con altri studi su Legge 10, catasto, rilievi, bandi e progettazione sostenibile.",
+      "titolo": "Consulenza per studi tecnici",
+      "testo": "Collaboriamo con studi tecnici e liberi professionisti sui progetti che richiedono più competenze. Noi seguiamo la parte energetica, voi il resto.",
+      "attivitaTitolo": "In cosa possiamo affiancarvi",
+      "attivita": ["Consulenza per la progettazione sostenibile", "Consulenza tecnica per bandi di finanziamento pubblici", "Rilievi planovolumetrici", "Servizi catastali", "Relazione tecnica ex Legge 10", "Pratiche doganali per impianti fotovoltaici e verifica delle accise non dovute"],
+      "comeTitolo": "Come collaboriamo",
+      "comeTesto": "Entriamo nel vostro gruppo di lavoro e ci adattiamo ai vostri tempi. Il committente riceve un lavoro più completo e consegnato prima.",
+      "contattoTesto": "Per proporci una collaborazione chiamateci o scriveteci su WhatsApp, oppure mandateci il progetto per email."
+    },
+
+    "chiSiamo": {
+      "titolo": "Chi siamo",
+      "testo": "Il nome dello studio viene dall'indirizzo, Via V. Vela 49, a Torino. Lo ha aperto nel 2010 l'ing. Natale Lombardo.",
+      "ruolo": "Ingegnere civile, titolare dello studio",
+      "storiaTitolo": "L'ing. Natale Lombardo",
+      "storia": [
+        "Si è laureato in Ingegneria Civile al Politecnico di Torino con una tesi sul bilancio energetico e ambientale degli edifici pubblici e privati del Comune di Livorno Ferraris.",
+        "Dal 2007 al 2010 ha lavorato in Onleco, società di consulenza e ricerca nata nell'incubatore di imprese innovative del Politecnico. Lì si è occupato di certificazioni e diagnosi energetiche, di studi di fattibilità per impianti geotermici, solari termici e fotovoltaici, e del bilancio energetico del Comune di Collegno. Ha collaborato alle linee guida del Ministero per l'uso efficiente dell'energia nel patrimonio culturale.",
+        "Negli stessi anni è stato coadiutore nei laboratori del Politecnico e nel 2009 ha insegnato al master «Efficienza energetica e fonti rinnovabili» di Vercelli.",
+        "Nel 2010 ha aperto StudioVela49."
+      ],
+      "lavoroTitolo": "Di cosa si occupa lo studio",
+      "lavoroTesto": "Del risparmio energetico degli edifici: l'involucro, nuovo o esistente, e gli impianti che lo servono. L'obiettivo è ridurre l'energia che serve e produrne una parte da fonti rinnovabili, così l'edificio pesa meno sull'ambiente e costa meno da gestire.",
+      "titoliTitolo": "Iscrizioni",
+      "titoli": ["Ordine degli Ingegneri della Provincia di Torino, n. {iscrizione}", "Elenco dei certificatori energetici della Regione Piemonte"],
+      "collaboratori": "Per catasto, rilievi e linee vita lo studio lavora con collaboratori esterni che hanno esperienza decennale nei loro settori.",
+      "strumentiTitolo": "Programmi di calcolo che usiamo",
+      "strumenti": ["Edilclima", "Docet", "Solarius-PV", "Solarius-T", "CasaClima"],
+      "motto": "Professionalità, trasparenza, disponibilità e concretezza. Cose dell'altro mondo? Noi facciamo il possibile affinché siano di quello che vogliamo vivere.",
+      "mottoFonte": "Il motto dello studio dal 2010"
+    },
+
+    "contatti": {
+      "titolo": "Contatti",
+      "testo": "Per un appuntamento o un'informazione chiamateci o scriveteci su WhatsApp. Rispondiamo anche per email.",
+      "dove": "Lo studio è in Via V. Vela 49, a Torino. In metropolitana scendete alla fermata Vinzaglio.",
+      "datiTitolo": "Dati dello studio"
+    },
+
+    "privacy": {
+      "titolo": "Informativa privacy",
+      "aggiornamento": "Aggiornata il 1° dicembre 2026.",
+      "sezioni": [
+        { "titolo": "Chi tratta i dati", "testo": "Il titolare del trattamento è StudioVela49 – Ing. Natale Lombardo, Via V. Vela 49, 10128 Torino (TO), P. IVA 10354130014, email <a href='mailto:info@studiovela49.it'>info@studiovela49.it</a>." },
+        { "titolo": "Quali dati", "testo": "Il sito non ha moduli e non raccoglie dati su di voi. Riceviamo solo i dati che ci date voi quando ci chiamate, ci scrivete su WhatsApp o per email: di solito nome, numero di telefono o email e quello che ci raccontate dell'immobile." },
+        { "titolo": "Perché li usiamo", "testo": "Per rispondervi e, se ci affidate un incarico, per svolgerlo e rispettare gli obblighi di legge, per esempio quelli fiscali (art. 6.1.b e 6.1.c del Regolamento UE 2016/679, GDPR). Non li usiamo per pubblicità e non li cediamo a nessuno." },
+        { "titolo": "Per quanto tempo", "testo": "I dati di chi ci contatta senza poi affidarci un incarico vengono cancellati quando non servono più per rispondere. I dati dei clienti si conservano per il tempo previsto dalla legge, di norma dieci anni per i documenti fiscali." },
+        { "titolo": "Servizi esterni", "testo": "Se ci scrivete su WhatsApp, il messaggio passa attraverso WhatsApp (Meta), che lo tratta secondo le sue regole. Il fornitore che ospita il sito registra, come tutti i server, dati tecnici di accesso (indirizzo IP, data e ora) per motivi di sicurezza." },
+        { "titolo": "I vostri diritti", "testo": "Potete chiedere in ogni momento di vedere i vostri dati, correggerli, cancellarli, limitarne l'uso o opporvi al trattamento (artt. 15-22 GDPR) scrivendo a <a href='mailto:info@studiovela49.it'>info@studiovela49.it</a>. Potete anche fare reclamo al Garante per la protezione dei dati personali (<a href='https://www.garanteprivacy.it'>www.garanteprivacy.it</a>)." }
+      ]
+    },
+
+    "cookie": {
+      "titolo": "Cookie",
+      "aggiornamento": "Aggiornata il 1° dicembre 2026.",
+      "sezioni": [
+        { "titolo": "Il sito non usa cookie", "testo": "Nessun cookie tecnico, di statistica o di pubblicità. Per questo non vi chiediamo il consenso con un banner." },
+        { "titolo": "Niente servizi esterni", "testo": "Caratteri, immagini e pagine sono tutti sul nostro server: il sito non carica nulla da Google o da altri servizi." },
+        { "titolo": "Link esterni", "testo": "I link a WhatsApp e a Google Maps portano su siti di altri, che hanno le proprie regole sui cookie. Finché non li toccate non viene caricato nulla." }
+      ]
+    },
+
+    "errore": {
+      "titolo": "Questa pagina non c'è",
+      "testo": "Forse l'indirizzo è cambiato con il nuovo sito. Potete ripartire dalla home o dall'elenco dei servizi.",
+      "altro": "<span lang='en'>Page not found</span> · <span lang='fr'>Page introuvable</span>",
+      "torna": "Torna alla home"
+    }
+  },
+
+  "en": {
+    "pagine": {
+      "home": { "percorso": "", "menu": "Home", "titolo": "StudioVela49 – Natale Lombardo, engineer | Energy certificates and audits in Turin", "descrizione": "Engineering practice at Via V. Vela 49, Turin: energy performance certificates (APE), energy audits, solar systems, tax deductions, condominiums and technical firms." },
+      "servizi": { "percorso": "services/", "menu": "Services", "titolo": "Services | StudioVela49, energy engineering in Turin", "descrizione": "Energy certificates, energy audits, solar systems, tax deduction paperwork, support for condominium managers and consulting for technical firms in Turin." },
+      "ape": { "percorso": "services/energy-performance-certificate/", "menu": "Energy Performance Certificate (APE)", "titolo": "Energy Performance Certificate (APE) in Turin | StudioVela49", "descrizione": "Need an APE to sell or rent your home? We come to inspect the property and deliver the certificate. Assessors listed in the Piedmont Region register." },
+      "diagnosi": { "percorso": "services/energy-audit/", "menu": "Energy audit", "titolo": "Energy audits for homes and businesses in Turin | StudioVela49", "descrizione": "We work out how much your home or business really consumes and which upgrades are worth doing, with a cost-benefit analysis." },
+      "solare": { "percorso": "services/solar-systems/", "menu": "Solar systems", "titolo": "Solar PV and solar thermal systems in Turin | StudioVela49", "descrizione": "Technical and financial feasibility, system choice, permits and incentives. Customs Agency paperwork for PV systems over 20 kWp." },
+      "bonus": { "percorso": "services/tax-deductions/", "menu": "Tax deductions", "titolo": "Tax deductions for home improvement works in Turin | StudioVela49", "descrizione": "We handle the paperwork for Italian tax deductions: choice of works, comparison of contractors' offers, technical documents and the APE after the works." },
+      "condominio": { "percorso": "services/condominium-managers/", "menu": "Condominium managers", "titolo": "Technical support for condominium managers in Turin | StudioVela49", "descrizione": "One point of contact for the technical side of the building: energy savings, heat metering, owners' meetings, contractors' offers." },
+      "studi": { "percorso": "services/technical-firms/", "menu": "For technical firms", "titolo": "Energy consulting for technical firms | StudioVela49", "descrizione": "We work with technical firms and professionals: sustainable design, funding calls, surveys, land registry, Law 10 reports, customs paperwork for PV." },
+      "chiSiamo": { "percorso": "about/", "menu": "About us", "titolo": "About us: Natale Lombardo, engineer | StudioVela49 Turin", "descrizione": "StudioVela49 is the practice of Natale Lombardo, a civil engineer trained at the Politecnico di Torino and registered with the Turin Order of Engineers (no. 11863T)." },
+      "contatti": { "percorso": "contact/", "menu": "Contact", "titolo": "Contact and opening hours | StudioVela49, Via V. Vela 49 Turin", "descrizione": "Phone and WhatsApp +39 339 270 9272, email info@studiovela49.it. Via V. Vela 49, Turin. Monday to Friday 9:00–13:00 and 14:30–18:30." },
+      "privacy": { "percorso": "privacy/", "menu": "Privacy", "titolo": "Privacy notice | StudioVela49", "descrizione": "How StudioVela49 handles the personal data of people who contact the practice by phone, WhatsApp or email." },
+      "cookie": { "percorso": "cookies/", "menu": "Cookies", "titolo": "Cookies | StudioVela49", "descrizione": "The StudioVela49 website uses no cookies." },
+      "errore": { "percorso": "404.html", "menu": "Page not found", "titolo": "Page not found | StudioVela49", "descrizione": "The page you are looking for does not exist." }
+    },
+
+    "ui": {
+      "salta": "Skip to content",
+      "menu": "Menu",
+      "navPrincipale": "Main navigation",
+      "lingua": "Language",
+      "briciole": "You are here",
+      "chiama": "Call",
+      "whatsapp": "WhatsApp",
+      "email": "Email",
+      "scriviWhatsapp": "Message us on WhatsApp",
+      "whatsappMessaggio": "Hello, I am writing from the StudioVela49 website.",
+      "telefono": "Phone",
+      "orari": "Opening hours",
+      "chiuso": "closed",
+      "indirizzo": "Address",
+      "apriMappa": "Open in Google Maps",
+      "piva": "VAT no.",
+      "iscrizione": "Order of Engineers of the Province of Turin, no. {iscrizione}",
+      "nuovaFinestra": "opens in a new window",
+      "contattoRapido": "Quick contact",
+      "fotoDaInserire": "Foto da inserire",
+      "tuttiServizi": "All services",
+      "vaiServizio": "Read",
+      "domande": "Frequently asked questions",
+      "piedeServizi": "Services",
+      "piedeStudio": "The practice",
+      "piedeContatti": "Contact"
+    },
+
+    "contattiFinale": {
+      "titolo": "Talk to us",
+      "testo": "The quickest way is a phone call or a WhatsApp message to +39 339 270 9272. If you prefer, send us an email."
+    },
+
+    "esempio": {
+      "titolo": "Certificate or audit? An example",
+      "testo": "Take two identical 70 m² flats on the same floor of the same building. In the first lives a retired couple who feel the cold and are at home most of the day. In the second lives a young man who works and only comes home in the evening.",
+      "colonne": ["", "APE certificate", "Energy audit"],
+      "righe": [
+        ["Heating", "on 24 hours a day for the whole season, as the standard assumes, for both", "the hours it is actually on in each flat"],
+        ["Hot water", "calculated on floor area", "calculated on the people who live there"],
+        ["Result", "the same energy class for both flats", "very different consumption"]
+      ],
+      "conclusione": "The APE is used to compare buildings and is mandatory to sell or rent. The audit is used to decide which works to do, which is why we always recommend one before an energy retrofit."
+    },
+
+    "home": {
+      "riga": "Engineering practice · Via V. Vela 49, Turin",
+      "titolo": "Energy certificates and energy audits in Turin",
+      "testo": "We are the practice of Natale Lombardo, engineer. Since 2010 we have been issuing energy performance certificates (APE), carrying out energy audits, advising on solar systems and handling tax deduction paperwork. We work for homeowners, condominium managers and technical firms.",
+      "serviziTitolo": "What we do",
+      "sopralluogo": {
+        "titolo": "We always inspect on site",
+        "testi": [
+          "We never issue a certificate without coming to see the property. The practice has followed this rule from the start.",
+          "On site we record the features of the building and its heating system and ask how you use it. That gives the document a sound technical basis, and it also tells you what could be improved."
+        ]
+      },
+      "chi": {
+        "titolo": "Who is behind the practice",
+        "testo": "Natale Lombardo, a civil engineer who graduated from the Politecnico di Torino. Before opening the practice he spent three years at Onleco, a consulting and research company born in the Politecnico's business incubator, working on energy certificates, audits and renewable energy systems.",
+        "link": "Read his story"
+      }
+    },
+
+    "servizi": {
+      "titolo": "Services",
+      "testo": "What the practice does, split between people with a home to certify or improve and people who manage buildings or projects.",
+      "gruppoPrivati": "For homeowners and businesses",
+      "gruppoProfessionisti": "For building managers and technical firms",
+      "altriTitolo": "With our partners",
+      "altriTesto": "With outside partners we also handle land registry work, building surveys and roof anchor lines (fall protection systems)."
+    },
+
+    "ape": {
+      "riassunto": "You need it to sell, rent or after renovation work. We always inspect the property first.",
+      "titolo": "Energy Performance Certificate (APE)",
+      "testo": "Need an APE to sell or rent your home? We come to inspect the property, collect its data and deliver the certificate. In Italy it is called APE (Attestato di Prestazione Energetica) and it is valid for up to ten years.",
+      "quandoTitolo": "When it is mandatory",
+      "quando": [
+        ["Sale", "The certificate must be attached to the sale contract. The seller takes care of it."],
+        ["Rental", "The owner makes it available to the tenant and gives them a copy."],
+        ["New building", "Every new building must have its own certificate."],
+        ["Renovation", "After works that change the energy performance of the building or its heating system, a new certificate is needed."]
+      ],
+      "sopralluogoTitolo": "No inspection, no certificate",
+      "sopralluogoTesto": "The practice works with assessors listed in the Piedmont Region register, who always come to see the property. A certificate drawn up remotely may contain wrong data and does not help you understand how to improve your home.",
+      "contieneTitolo": "What the certificate tells you",
+      "contieneTesto": "The energy class of the property, from A4 (best) to G, and some recommendations to improve it. If you are thinking about works, they are a good place to start.",
+      "domande": [
+        { "d": "How long is an APE valid?", "r": "Up to ten years from issue. It must be updated sooner if you carry out works that change the energy performance of the building or its heating system." },
+        { "d": "Who can issue an APE?", "r": "An energy assessor listed in the regional register. The practice works with assessors listed by the Piedmont Region." },
+        { "d": "Are the APE and an energy audit the same thing?", "r": "No. The APE calculates consumption with standard use, the same for everyone, so buildings can be compared. The audit calculates real consumption and tells you which upgrades are worth it." }
+      ],
+      "contattoTesto": "For an APE, call us or send a WhatsApp message: tell us where the property is and what you need the certificate for, and we will book the inspection."
+    },
+
+    "diagnosi": {
+      "riassunto": "We work out how much your home or business really consumes and which upgrades are worth doing.",
+      "titolo": "Energy audit",
+      "testo": "An energy audit works out how much your home or business really consumes, based on how you use it. It is done before any works, to see which ones are worth it.",
+      "comeTitolo": "How we do it",
+      "come": [
+        ["Inspection and interview", "We come to you, look at the building and its systems and ask how you use the space."],
+        ["Weak spots", "We find where energy is being lost, in the building and in its systems."],
+        ["Simulations", "We calculate the effect of possible upgrades before you spend anything."],
+        ["Costs and benefits", "For each upgrade we tell you what it costs and how much it saves you. Then you decide."]
+      ],
+      "aziendeTitolo": "For businesses too",
+      "aziendeTesto": "Two businesses of the same size can consume very differently: it only takes machinery that heats the rooms in one of them, or processes that need special conditions.",
+      "citazione": "Saving energy is a journey whose length is measured in costs. A good energy audit is the signposting that shows you the least winding route.",
+      "contattoTesto": "For an energy audit, call us or send a WhatsApp message: tell us about the home or business and what you would like to improve."
+    },
+
+    "solare": {
+      "riassunto": "We assess whether a solar PV or solar thermal system makes sense and handle the paperwork.",
+      "titolo": "Solar systems",
+      "testo": "Solar PV to produce electricity, solar thermal for hot water. We help you work out whether a system makes sense and which one to choose, then we handle the paperwork.",
+      "dato": "In Italy every square metre receives between 1,100 and 1,600 kWh of energy from the sun each year.",
+      "fasiTitolo": "How we help",
+      "fasi": [
+        ["Feasibility", "We assess whether the system can be built and whether it pays off, starting from your consumption."],
+        ["Choosing the system", "Solar PV, solar thermal or both: we tell you what makes sense for you."],
+        ["Paperwork", "We prepare the filings needed to install and run the system."],
+        ["Incentives", "We tell you which incentives are available at the time and prepare the application."]
+      ],
+      "doganeTitolo": "PV systems over 20 kWp",
+      "doganeTesto": "Under Italian rules, larger systems have obligations towards the Customs Agency. We take care of them:",
+      "dogane": ["registration as an electricity production site", "annual production declaration", "keeping the registers", "checking and recovering excise duty paid in error"],
+      "contattoTesto": "For a solar system, call us or send a WhatsApp message: tell us where the building is and what kind of roof it has."
+    },
+
+    "bonus": {
+      "riassunto": "We handle the paperwork for tax deductions, from choosing the works to the APE afterwards.",
+      "titolo": "Tax deductions for home improvement works",
+      "testo": "Italian tax deductions for home works change often: rates, caps and deadlines are rarely the same from one year to the next. That is why we start from your case and check what applies at that moment.",
+      "cosaTitolo": "What we do",
+      "cosa": [
+        ["Choosing the works", "We help you understand which works are worth doing."],
+        ["Contractors' offers", "We read the offers you have received and tell you which one is technically the best."],
+        ["Paperwork", "We prepare the technical documents needed to claim the deduction."],
+        ["APE after the works", "Where required, we issue the energy certificate once the works are finished."]
+      ],
+      "parcellaTitolo": "The engineer's fees may be deductible too",
+      "parcellaTesto": "Professional fees needed for the works and the certification are usually deductible as well. We check this for your claim.",
+      "consiglio": "Call us before the works start: some paperwork has to be set up beforehand, not afterwards.",
+      "contattoTesto": "For tax deductions, call us or send a WhatsApp message: tell us what works you want to do and where the property is."
+    },
+
+    "condominio": {
+      "riassunto": "We handle the technical side of the building for the manager, including at owners' meetings.",
+      "titolo": "Support for condominium managers",
+      "testo": "For building managers we are a single point of contact for everything technical in the building. One phone call or one meeting tells you where the works stand and what needs deciding.",
+      "schema": ["Building manager", "StudioVela49", "Contractors and owners' meeting"],
+      "cosaTitolo": "What we take care of",
+      "cosa": [
+        ["Energy savings", "We assess upgrades to the building and the shared systems."],
+        ["Heat metering", "We support you on splitting heating costs between the flats."],
+        ["Owners' meetings", "We attend the meeting and explain the technical side to the owners."],
+        ["Contractors' offers", "We gather the contractors' proposals and help the owners choose."],
+        ["Dealing with contractors", "We act as the link between the manager and the contractors during the works."]
+      ],
+      "nota": "When everyone looks only at the lowest price, organisation is what separates a job done well from nasty surprises.",
+      "contattoTesto": "If you manage buildings, call us or send a WhatsApp message and we will arrange a meeting."
+    },
+
+    "studi": {
+      "riassunto": "We work with other firms on Law 10 reports, land registry, surveys, funding calls and sustainable design.",
+      "titolo": "Consulting for technical firms",
+      "testo": "We work with technical firms and freelance professionals on projects that need several disciplines. We take care of the energy side, you handle the rest.",
+      "attivitaTitolo": "Where we can support you",
+      "attivita": ["Sustainable design consulting", "Technical support for public funding calls", "Building surveys", "Land registry services", "Energy compliance reports under Italian Law 10", "Customs paperwork for PV systems and checks on excise duty paid in error"],
+      "comeTitolo": "How we work together",
+      "comeTesto": "We join your team and fit around your schedule. The client gets a more complete piece of work, delivered sooner.",
+      "contattoTesto": "To propose a collaboration, call us or send a WhatsApp message, or email us the project."
+    },
+
+    "chiSiamo": {
+      "titolo": "About us",
+      "testo": "The practice takes its name from its address, Via V. Vela 49 in Turin. Natale Lombardo opened it in 2010.",
+      "ruolo": "Civil engineer, head of the practice",
+      "storiaTitolo": "Natale Lombardo, engineer",
+      "storia": [
+        "He graduated in Civil Engineering from the Politecnico di Torino with a thesis on the energy and environmental balance of public and private buildings in the town of Livorno Ferraris.",
+        "From 2007 to 2010 he worked at Onleco, a consulting and research company born in the Politecnico's incubator for innovative businesses. There he worked on energy certificates and audits, feasibility studies for geothermal, solar thermal and PV systems, and the energy balance of the town of Collegno. He contributed to the Ministry's guidelines on efficient energy use in cultural heritage buildings.",
+        "In the same years he was an assistant in the Politecnico's laboratories, and in 2009 he taught on the master's course “Energy efficiency and renewable sources” in Vercelli.",
+        "In 2010 he opened StudioVela49."
+      ],
+      "lavoroTitolo": "What the practice works on",
+      "lavoroTesto": "Energy efficiency in buildings: the building envelope, new or existing, and the systems that serve it. The aim is to reduce the energy a building needs and produce part of it from renewable sources, so that it weighs less on the environment and costs less to run.",
+      "titoliTitolo": "Registrations",
+      "titoli": ["Order of Engineers of the Province of Turin, no. {iscrizione}", "Register of energy assessors of the Piedmont Region"],
+      "collaboratori": "For land registry work, surveys and roof anchor lines the practice works with outside partners who have ten years' experience or more in their fields.",
+      "strumentiTitolo": "Calculation software we use",
+      "strumenti": ["Edilclima", "Docet", "Solarius-PV", "Solarius-T", "CasaClima"],
+      "motto": "Professionalism, transparency, availability and practicality. Too good to be true? We do our best to make them part of the world we want to live in.",
+      "mottoFonte": "The practice's motto since 2010"
+    },
+
+    "contatti": {
+      "titolo": "Contact",
+      "testo": "For an appointment or some information, call us or send a WhatsApp message. We also reply by email.",
+      "dove": "The practice is at Via V. Vela 49, Turin. By metro, get off at Vinzaglio.",
+      "datiTitolo": "Practice details"
+    },
+
+    "privacy": {
+      "titolo": "Privacy notice",
+      "aggiornamento": "Updated on 1 December 2026.",
+      "sezioni": [
+        { "titolo": "Who handles the data", "testo": "The data controller is StudioVela49 – Natale Lombardo, Via V. Vela 49, 10128 Turin (TO), Italy, VAT no. 10354130014, email <a href='mailto:info@studiovela49.it'>info@studiovela49.it</a>." },
+        { "titolo": "What data", "testo": "The website has no forms and collects no data about you. We only receive what you give us when you call, send a WhatsApp message or email us: usually your name, phone number or email address and what you tell us about the property." },
+        { "titolo": "Why we use it", "testo": "To reply to you and, if you give us a job, to carry it out and meet our legal obligations, such as tax rules (Art. 6(1)(b) and 6(1)(c) of EU Regulation 2016/679, GDPR). We do not use it for advertising and we do not pass it on to anyone." },
+        { "titolo": "How long we keep it", "testo": "Data from people who contact us without then giving us a job is deleted once it is no longer needed to reply. Client data is kept for the period required by law, usually ten years for tax documents." },
+        { "titolo": "Outside services", "testo": "If you message us on WhatsApp, the message goes through WhatsApp (Meta), which handles it under its own rules. Like any server, the provider hosting the website logs technical access data (IP address, date and time) for security reasons." },
+        { "titolo": "Your rights", "testo": "You can ask at any time to see, correct or delete your data, restrict its use or object to its processing (Articles 15-22 GDPR) by writing to <a href='mailto:info@studiovela49.it'>info@studiovela49.it</a>. You can also complain to the Italian data protection authority, the Garante per la protezione dei dati personali (<a href='https://www.garanteprivacy.it'>www.garanteprivacy.it</a>)." }
+      ]
+    },
+
+    "cookie": {
+      "titolo": "Cookies",
+      "aggiornamento": "Updated on 1 December 2026.",
+      "sezioni": [
+        { "titolo": "The website uses no cookies", "testo": "No technical, analytics or advertising cookies. That is why there is no consent banner." },
+        { "titolo": "No outside services", "testo": "Fonts, images and pages all sit on our own server: the website loads nothing from Google or other services." },
+        { "titolo": "External links", "testo": "Links to WhatsApp and Google Maps take you to other websites, which have their own cookie rules. Nothing loads until you tap them." }
+      ]
+    },
+
+    "errore": {
+      "titolo": "This page doesn't exist",
+      "testo": "The address may have changed with the new website. You can start again from the home page or the list of services.",
+      "altro": "<span lang='it'>Pagina non trovata</span> · <span lang='fr'>Page introuvable</span>",
+      "torna": "Back to the home page"
+    }
+  },
+
+  "fr": {
+    "pagine": {
+      "home": { "percorso": "", "menu": "Accueil", "titolo": "StudioVela49 – Ingénieur Natale Lombardo | Diagnostics et audits énergétiques à Turin", "descrizione": "Cabinet d'ingénierie Via V. Vela 49 à Turin : diagnostic de performance énergétique (APE), audits énergétiques, solaire, déductions fiscales, copropriétés et bureaux d'études." },
+      "servizi": { "percorso": "services/", "menu": "Services", "titolo": "Services | StudioVela49, ingénierie énergétique à Turin", "descrizione": "Diagnostics de performance énergétique, audits, installations solaires, dossiers de déductions fiscales, assistance aux syndics et conseil aux bureaux d'études à Turin." },
+      "ape": { "percorso": "services/diagnostic-de-performance-energetique/", "menu": "Diagnostic de performance énergétique (APE)", "titolo": "Diagnostic de performance énergétique (APE) à Turin | StudioVela49", "descrizione": "Il vous faut l'APE pour vendre ou louer ? Nous venons visiter le bien et vous remettons l'attestation. Certificateurs inscrits auprès de la Région Piémont." },
+      "diagnosi": { "percorso": "services/audit-energetique/", "menu": "Audit énergétique", "titolo": "Audit énergétique de logements et d'entreprises à Turin | StudioVela49", "descrizione": "Nous calculons ce que votre logement ou votre entreprise consomme vraiment et quels travaux valent la peine, avec l'analyse coûts-bénéfices." },
+      "solare": { "percorso": "services/installations-solaires/", "menu": "Installations solaires", "titolo": "Photovoltaïque et solaire thermique à Turin | StudioVela49", "descrizione": "Faisabilité technique et économique, choix de l'installation, démarches et aides. Démarches douanières pour le photovoltaïque au-delà de 20 kWc." },
+      "bonus": { "percorso": "services/deductions-fiscales/", "menu": "Déductions fiscales", "titolo": "Déductions fiscales pour les travaux du logement à Turin | StudioVela49", "descrizione": "Nous montons le dossier de déduction fiscale : choix des travaux, comparaison des offres des entreprises, documents techniques et APE après travaux." },
+      "condominio": { "percorso": "services/syndics-de-copropriete/", "menu": "Syndics de copropriété", "titolo": "Assistance technique aux syndics de copropriété à Turin | StudioVela49", "descrizione": "Un seul interlocuteur pour la partie technique de l'immeuble : économies d'énergie, répartition du chauffage, assemblées, offres des entreprises." },
+      "studi": { "percorso": "services/bureaux-d-etudes/", "menu": "Pour les bureaux d'études", "titolo": "Conseil énergétique pour bureaux d'études | StudioVela49", "descrizione": "Nous travaillons avec les bureaux d'études : conception durable, appels à projets, relevés, cadastre, rapport « Loi 10 », démarches douanières photovoltaïques." },
+      "chiSiamo": { "percorso": "a-propos/", "menu": "Qui sommes-nous", "titolo": "Qui sommes-nous : l'ingénieur Natale Lombardo | StudioVela49 Turin", "descrizione": "StudioVela49 est le cabinet de Natale Lombardo, ingénieur civil formé à l'École polytechnique de Turin, inscrit à l'Ordre des ingénieurs de Turin (n° 11863T)." },
+      "contatti": { "percorso": "contact/", "menu": "Contact", "titolo": "Contact et horaires | StudioVela49, Via V. Vela 49 Turin", "descrizione": "Téléphone et WhatsApp +39 339 270 9272, e-mail info@studiovela49.it. Via V. Vela 49, Turin. Du lundi au vendredi 9h–13h et 14h30–18h30." },
+      "privacy": { "percorso": "confidentialite/", "menu": "Confidentialité", "titolo": "Politique de confidentialité | StudioVela49", "descrizione": "Comment StudioVela49 traite les données personnelles des personnes qui le contactent par téléphone, WhatsApp ou e-mail." },
+      "cookie": { "percorso": "cookies/", "menu": "Cookies", "titolo": "Cookies | StudioVela49", "descrizione": "Le site de StudioVela49 n'utilise aucun cookie." },
+      "errore": { "percorso": "404.html", "menu": "Page introuvable", "titolo": "Page introuvable | StudioVela49", "descrizione": "La page que vous cherchez n'existe pas." }
+    },
+
+    "ui": {
+      "salta": "Aller au contenu",
+      "menu": "Menu",
+      "navPrincipale": "Navigation principale",
+      "lingua": "Langue",
+      "briciole": "Vous êtes ici",
+      "chiama": "Appeler",
+      "whatsapp": "WhatsApp",
+      "email": "E-mail",
+      "scriviWhatsapp": "Écrivez-nous sur WhatsApp",
+      "whatsappMessaggio": "Bonjour, je vous écris depuis le site de StudioVela49.",
+      "telefono": "Téléphone",
+      "orari": "Horaires",
+      "chiuso": "fermé",
+      "indirizzo": "Adresse",
+      "apriMappa": "Ouvrir dans Google Maps",
+      "piva": "N° TVA",
+      "iscrizione": "Ordre des ingénieurs de la province de Turin, n° {iscrizione}",
+      "nuovaFinestra": "s'ouvre dans une nouvelle fenêtre",
+      "contattoRapido": "Contact rapide",
+      "fotoDaInserire": "Foto da inserire",
+      "tuttiServizi": "Tous les services",
+      "vaiServizio": "Lire",
+      "domande": "Questions fréquentes",
+      "piedeServizi": "Services",
+      "piedeStudio": "Le cabinet",
+      "piedeContatti": "Contact"
+    },
+
+    "contattiFinale": {
+      "titolo": "Pour en parler avec nous",
+      "testo": "Le plus rapide, c'est un appel ou un message WhatsApp au +39 339 270 9272. Si vous préférez, écrivez-nous un e-mail."
+    },
+
+    "esempio": {
+      "titolo": "APE ou audit ? Un exemple",
+      "testo": "Prenez deux appartements identiques de 70 m², au même étage du même immeuble. Dans le premier vit un couple de retraités frileux, chez eux presque toute la journée. Dans le second vit un jeune actif qui ne rentre que le soir.",
+      "colonne": ["", "APE", "Audit énergétique"],
+      "righe": [
+        ["Chauffage", "allumé 24 heures sur 24 toute la saison, comme le prévoit la norme, pour les deux", "les heures où il est vraiment allumé dans chaque appartement"],
+        ["Eau chaude", "calculée sur la surface", "calculée sur le nombre d'habitants"],
+        ["Résultat", "la même classe énergétique pour les deux appartements", "des consommations très différentes"]
+      ],
+      "conclusione": "L'APE sert à comparer les bâtiments entre eux et il est obligatoire pour vendre ou louer. L'audit sert à décider quels travaux faire : c'est pourquoi nous vous conseillons toujours d'en faire un avant une rénovation énergétique."
+    },
+
+    "home": {
+      "riga": "Cabinet d'ingénierie · Via V. Vela 49, Turin",
+      "titolo": "Diagnostics et audits énergétiques à Turin",
+      "testo": "Nous sommes le cabinet de l'ingénieur Natale Lombardo. Depuis 2010, nous réalisons des diagnostics de performance énergétique (APE), des audits énergétiques, du conseil en installations solaires et des dossiers de déductions fiscales. Nous travaillons pour des particuliers, des syndics de copropriété et des bureaux d'études.",
+      "serviziTitolo": "Ce que nous faisons",
+      "sopralluogo": {
+        "titolo": "Nous venons toujours sur place",
+        "testi": [
+          "Nous ne rédigeons jamais de certificat sans être venus voir le bien. C'est une règle que le cabinet s'est fixée dès le départ.",
+          "Sur place, nous relevons les caractéristiques du logement et de l'installation et nous vous demandons comment vous l'utilisez. Le document a ainsi une base technique solide et vous indique aussi ce qui peut être amélioré."
+        ]
+      },
+      "chi": {
+        "titolo": "Qui est derrière le cabinet",
+        "testo": "Natale Lombardo, ingénieur civil diplômé de l'École polytechnique de Turin. Avant d'ouvrir le cabinet, il a travaillé trois ans chez Onleco, société de conseil et de recherche née dans l'incubateur de l'École polytechnique, sur les certifications, les audits et les installations à énergies renouvelables.",
+        "link": "Lire son parcours"
+      }
+    },
+
+    "servizi": {
+      "titolo": "Services",
+      "testo": "Ce que fait le cabinet, entre ceux qui ont un logement à certifier ou à améliorer et ceux qui gèrent des bâtiments ou des projets.",
+      "gruppoPrivati": "Pour les particuliers et les entreprises",
+      "gruppoProfessionisti": "Pour les syndics et les bureaux d'études",
+      "altriTitolo": "Avec nos partenaires",
+      "altriTesto": "Avec des partenaires externes, nous traitons aussi le cadastre, les relevés de bâtiments et les lignes de vie (dispositifs antichute en toiture)."
+    },
+
+    "ape": {
+      "riassunto": "Il vous le faut pour vendre, louer ou après une rénovation. Toujours après une visite sur place.",
+      "titolo": "Diagnostic de performance énergétique (APE)",
+      "testo": "Il vous faut l'APE pour vendre ou louer votre logement ? Nous venons visiter le bien, relevons ses données et vous remettons l'attestation. En Italie, l'équivalent du DPE s'appelle APE (Attestato di Prestazione Energetica) ; il est valable jusqu'à dix ans.",
+      "quandoTitolo": "Quand il est obligatoire",
+      "quando": [
+        ["Vente", "L'attestation doit être annexée à l'acte de vente. C'est le vendeur qui s'en charge."],
+        ["Location", "Le propriétaire la met à disposition du locataire et lui en remet une copie."],
+        ["Construction neuve", "Chaque bâtiment neuf doit avoir sa propre attestation."],
+        ["Rénovation", "Après des travaux qui modifient la performance énergétique du bâtiment ou de l'installation, il faut une nouvelle attestation."]
+      ],
+      "sopralluogoTitolo": "Pas de visite, pas d'attestation",
+      "sopralluogoTesto": "Le cabinet travaille avec des certificateurs inscrits auprès de la Région Piémont, qui viennent toujours voir le bien. Une attestation faite à distance risque de contenir des données fausses et ne vous aide pas à améliorer votre logement.",
+      "contieneTitolo": "Ce que contient l'attestation",
+      "contieneTesto": "La classe énergétique du bien, de A4 (la meilleure) à G, et quelques recommandations pour l'améliorer. Si vous envisagez des travaux, c'est un bon point de départ.",
+      "domande": [
+        { "d": "Combien de temps l'APE est-il valable ?", "r": "Jusqu'à dix ans après sa délivrance. Il doit être refait plus tôt si vous réalisez des travaux qui modifient la performance énergétique du bâtiment ou de l'installation." },
+        { "d": "Qui peut établir l'APE ?", "r": "Un certificateur énergétique inscrit sur la liste régionale. Le cabinet travaille avec des certificateurs inscrits auprès de la Région Piémont." },
+        { "d": "L'APE et l'audit énergétique, c'est la même chose ?", "r": "Non. L'APE calcule la consommation selon un usage standard, le même pour tous, pour pouvoir comparer les bâtiments. L'audit calcule la consommation réelle et vous indique les travaux qui valent la peine." }
+      ],
+      "contattoTesto": "Pour un APE, appelez-nous ou écrivez-nous sur WhatsApp : dites-nous où se trouve le bien et à quoi vous servira l'attestation, et nous fixerons la visite."
+    },
+
+    "diagnosi": {
+      "riassunto": "Nous calculons ce que votre logement ou votre entreprise consomme vraiment et quels travaux valent la peine.",
+      "titolo": "Audit énergétique",
+      "testo": "L'audit énergétique calcule ce que votre logement ou votre entreprise consomme vraiment, selon l'usage que vous en faites. Il se fait avant les travaux, pour savoir lesquels valent la peine.",
+      "comeTitolo": "Comment nous le réalisons",
+      "come": [
+        ["Visite et entretien", "Nous venons chez vous, examinons le bâtiment et les installations et vous demandons comment vous utilisez les lieux."],
+        ["Points faibles", "Nous repérons où l'énergie se perd, dans le bâtiment et dans les installations."],
+        ["Simulations", "Nous calculons l'effet des travaux possibles avant que vous ne dépensiez quoi que ce soit."],
+        ["Coûts et bénéfices", "Pour chaque intervention, nous vous disons ce qu'elle coûte et ce qu'elle vous fait économiser. Ensuite, vous décidez."]
+      ],
+      "aziendeTitolo": "Pour les entreprises aussi",
+      "aziendeTesto": "Deux entreprises de même taille peuvent consommer très différemment : il suffit que l'une ait des machines qui chauffent les locaux ou des procédés qui demandent des conditions particulières.",
+      "citazione": "Les économies d'énergie sont un parcours dont la longueur se mesure en coûts. Un bon audit énergétique est la signalisation qui indique le chemin le moins sinueux.",
+      "contattoTesto": "Pour un audit, appelez-nous ou écrivez-nous sur WhatsApp : décrivez-nous le logement ou l'entreprise et ce que vous aimeriez améliorer."
+    },
+
+    "solare": {
+      "riassunto": "Nous évaluons si une installation photovoltaïque ou solaire thermique est rentable et montons les dossiers.",
+      "titolo": "Installations solaires",
+      "testo": "Le photovoltaïque pour produire de l'électricité, le solaire thermique pour l'eau chaude. Nous vous aidons à savoir si l'installation est rentable et laquelle choisir, puis nous montons les dossiers.",
+      "dato": "En Italie, chaque mètre carré reçoit du soleil entre 1 100 et 1 600 kWh d'énergie par an.",
+      "fasiTitolo": "Notre accompagnement",
+      "fasi": [
+        ["Faisabilité", "Nous évaluons si l'installation est réalisable et rentable, à partir de vos consommations."],
+        ["Choix de l'installation", "Photovoltaïque, solaire thermique ou les deux : nous vous disons ce qui a du sens pour vous."],
+        ["Démarches", "Nous préparons les dossiers pour l'installation et l'exploitation."],
+        ["Aides", "Nous vous indiquons les aides disponibles au moment voulu et préparons la demande."]
+      ],
+      "doganeTitolo": "Installations photovoltaïques de plus de 20 kWc",
+      "doganeTesto": "En Italie, les grandes installations ont des obligations envers l'Agence des douanes. Nous nous en chargeons :",
+      "dogane": ["déclaration d'atelier de production électrique", "déclaration annuelle de production", "tenue des registres", "vérification et récupération des accises indûment versées"],
+      "contattoTesto": "Pour une installation solaire, appelez-nous ou écrivez-nous sur WhatsApp : dites-nous où se trouve le bâtiment et quel type de toit il a."
+    },
+
+    "bonus": {
+      "riassunto": "Nous montons le dossier de déduction fiscale, du choix des travaux à l'APE final.",
+      "titolo": "Déductions fiscales pour les travaux du logement",
+      "testo": "En Italie, les déductions fiscales pour les travaux changent souvent : taux, plafonds et échéances ne sont presque jamais les mêmes d'une année sur l'autre. C'est pourquoi nous partons de votre cas et vérifions ce qui s'applique à ce moment-là.",
+      "cosaTitolo": "Ce que nous faisons",
+      "cosa": [
+        ["Choix des travaux", "Nous vous aidons à savoir quels travaux valent la peine."],
+        ["Offres des entreprises", "Nous lisons les offres reçues et vous disons laquelle est techniquement la meilleure."],
+        ["Dossier", "Nous préparons les documents techniques pour demander la déduction."],
+        ["APE après travaux", "Quand c'est demandé, nous établissons l'attestation en fin de chantier."]
+      ],
+      "parcellaTitolo": "Les honoraires de l'ingénieur peuvent aussi être déductibles",
+      "parcellaTesto": "En général, les honoraires nécessaires aux travaux et à la certification sont déductibles eux aussi. Nous le vérifions pour votre dossier.",
+      "consiglio": "Appelez-nous avant de commencer les travaux : certains dossiers se préparent avant, pas après.",
+      "contattoTesto": "Pour les déductions fiscales, appelez-nous ou écrivez-nous sur WhatsApp : dites-nous quels travaux vous envisagez et où se trouve le bien."
+    },
+
+    "condominio": {
+      "riassunto": "Nous suivons la partie technique de l'immeuble pour le syndic, y compris en assemblée.",
+      "titolo": "Assistance aux syndics de copropriété",
+      "testo": "Pour le syndic, nous sommes l'interlocuteur unique pour toute la partie technique de l'immeuble. Un appel ou un rendez-vous suffit pour savoir où en sont les travaux et ce qu'il reste à décider.",
+      "schema": ["Syndic", "StudioVela49", "Entreprises et assemblée"],
+      "cosaTitolo": "Ce dont nous nous occupons",
+      "cosa": [
+        ["Économies d'énergie", "Nous évaluons les travaux sur le bâtiment et les installations communes."],
+        ["Répartition du chauffage", "Nous vous accompagnons sur la répartition des consommations de chauffage."],
+        ["Assemblées", "Nous participons à l'assemblée et expliquons aux copropriétaires la partie technique."],
+        ["Offres des entreprises", "Nous réunissons les propositions des entreprises et aidons l'assemblée à choisir."],
+        ["Relations avec les entreprises", "Nous faisons le lien entre le syndic et les entreprises pendant les travaux."]
+      ],
+      "nota": "Quand on ne regarde que le prix le plus bas, c'est l'organisation qui fait la différence entre un travail bien fait et les mauvaises surprises.",
+      "contattoTesto": "Si vous gérez des copropriétés, appelez-nous ou écrivez-nous sur WhatsApp et nous fixerons un rendez-vous."
+    },
+
+    "studi": {
+      "riassunto": "Nous travaillons avec d'autres bureaux sur la « Loi 10 », le cadastre, les relevés, les appels à projets et la conception durable.",
+      "titolo": "Conseil aux bureaux d'études",
+      "testo": "Nous travaillons avec des bureaux d'études et des professionnels libéraux sur les projets qui demandent plusieurs compétences. Nous prenons en charge la partie énergétique, vous le reste.",
+      "attivitaTitolo": "Où nous pouvons vous épauler",
+      "attivita": ["Conseil en conception durable", "Assistance technique aux appels à projets publics", "Relevés de bâtiments", "Démarches cadastrales", "Rapport technique au titre de la « Loi 10 » italienne", "Démarches douanières pour le photovoltaïque et vérification des accises indûment versées"],
+      "comeTitolo": "Notre façon de collaborer",
+      "comeTesto": "Nous rejoignons votre équipe et nous adaptons à votre calendrier. Le maître d'ouvrage reçoit un travail plus complet, livré plus tôt.",
+      "contattoTesto": "Pour nous proposer une collaboration, appelez-nous, écrivez-nous sur WhatsApp ou envoyez-nous le projet par e-mail."
+    },
+
+    "chiSiamo": {
+      "titolo": "Qui sommes-nous",
+      "testo": "Le cabinet tient son nom de son adresse, Via V. Vela 49 à Turin. Natale Lombardo l'a ouvert en 2010.",
+      "ruolo": "Ingénieur civil, à la tête du cabinet",
+      "storiaTitolo": "Natale Lombardo, ingénieur",
+      "storia": [
+        "Il est diplômé en génie civil de l'École polytechnique de Turin, avec un mémoire sur le bilan énergétique et environnemental des bâtiments publics et privés de la commune de Livorno Ferraris.",
+        "De 2007 à 2010, il a travaillé chez Onleco, société de conseil et de recherche née dans l'incubateur d'entreprises innovantes de l'École polytechnique. Il s'y est occupé de certifications et d'audits énergétiques, d'études de faisabilité pour la géothermie, le solaire thermique et le photovoltaïque, et du bilan énergétique de la commune de Collegno. Il a contribué aux lignes directrices du ministère sur l'usage efficace de l'énergie dans le patrimoine culturel.",
+        "Pendant ces années, il a été assistant dans les laboratoires de l'École polytechnique et, en 2009, il a enseigné au master « Efficacité énergétique et énergies renouvelables » de Verceil.",
+        "En 2010, il a ouvert StudioVela49."
+      ],
+      "lavoroTitolo": "Le travail du cabinet",
+      "lavoroTesto": "L'efficacité énergétique des bâtiments : l'enveloppe, neuve ou existante, et les installations qui la desservent. Le but est de réduire l'énergie nécessaire et d'en produire une partie à partir de sources renouvelables, pour que le bâtiment pèse moins sur l'environnement et coûte moins cher à gérer.",
+      "titoliTitolo": "Inscriptions",
+      "titoli": ["Ordre des ingénieurs de la province de Turin, n° {iscrizione}", "Liste des certificateurs énergétiques de la Région Piémont"],
+      "collaboratori": "Pour le cadastre, les relevés et les lignes de vie, le cabinet travaille avec des partenaires externes qui ont au moins dix ans d'expérience dans leur domaine.",
+      "strumentiTitolo": "Logiciels de calcul utilisés",
+      "strumenti": ["Edilclima", "Docet", "Solarius-PV", "Solarius-T", "CasaClima"],
+      "motto": "Professionnalisme, transparence, disponibilité et pragmatisme. Trop beau pour être vrai ? Nous faisons notre possible pour qu'ils fassent partie du monde où nous voulons vivre.",
+      "mottoFonte": "La devise du cabinet depuis 2010"
+    },
+
+    "contatti": {
+      "titolo": "Contact",
+      "testo": "Pour un rendez-vous ou un renseignement, appelez-nous ou écrivez-nous sur WhatsApp. Nous répondons aussi par e-mail.",
+      "dove": "Le cabinet se trouve Via V. Vela 49, à Turin. En métro, descendez à la station Vinzaglio.",
+      "datiTitolo": "Coordonnées du cabinet"
+    },
+
+    "privacy": {
+      "titolo": "Politique de confidentialité",
+      "aggiornamento": "Mise à jour le 1er décembre 2026.",
+      "sezioni": [
+        { "titolo": "Qui traite les données", "testo": "Le responsable du traitement est StudioVela49 – Natale Lombardo, Via V. Vela 49, 10128 Turin (TO), Italie, n° TVA 10354130014, e-mail <a href='mailto:info@studiovela49.it'>info@studiovela49.it</a>." },
+        { "titolo": "Quelles données", "testo": "Le site n'a pas de formulaire et ne collecte aucune donnée vous concernant. Nous recevons seulement ce que vous nous communiquez en nous appelant, en nous écrivant sur WhatsApp ou par e-mail : en général votre nom, votre numéro de téléphone ou votre e-mail et ce que vous nous dites du bien." },
+        { "titolo": "Pourquoi nous les utilisons", "testo": "Pour vous répondre et, si vous nous confiez une mission, pour l'exécuter et respecter nos obligations légales, notamment fiscales (art. 6.1.b et 6.1.c du Règlement UE 2016/679, RGPD). Nous ne les utilisons pas pour de la publicité et ne les transmettons à personne." },
+        { "titolo": "Durée de conservation", "testo": "Les données des personnes qui nous contactent sans nous confier de mission sont effacées dès qu'elles ne sont plus utiles pour répondre. Les données des clients sont conservées pendant la durée prévue par la loi, en général dix ans pour les documents fiscaux." },
+        { "titolo": "Services externes", "testo": "Si vous nous écrivez sur WhatsApp, le message passe par WhatsApp (Meta), qui le traite selon ses propres règles. Comme tout serveur, l'hébergeur du site enregistre des données techniques d'accès (adresse IP, date et heure) pour des raisons de sécurité." },
+        { "titolo": "Vos droits", "testo": "Vous pouvez demander à tout moment à consulter vos données, les corriger, les effacer, en limiter l'usage ou vous opposer à leur traitement (art. 15 à 22 du RGPD) en écrivant à <a href='mailto:info@studiovela49.it'>info@studiovela49.it</a>. Vous pouvez aussi saisir l'autorité italienne de protection des données, le Garante per la protezione dei dati personali (<a href='https://www.garanteprivacy.it'>www.garanteprivacy.it</a>)." }
+      ]
+    },
+
+    "cookie": {
+      "titolo": "Cookies",
+      "aggiornamento": "Mise à jour le 1er décembre 2026.",
+      "sezioni": [
+        { "titolo": "Le site n'utilise aucun cookie", "testo": "Aucun cookie technique, de statistiques ou de publicité. C'est pourquoi il n'y a pas de bandeau de consentement." },
+        { "titolo": "Aucun service externe", "testo": "Polices, images et pages sont toutes sur notre serveur : le site ne charge rien depuis Google ou d'autres services." },
+        { "titolo": "Liens externes", "testo": "Les liens vers WhatsApp et Google Maps mènent à d'autres sites, qui ont leurs propres règles sur les cookies. Rien ne se charge tant que vous ne les touchez pas." }
+      ]
+    },
+
+    "errore": {
+      "titolo": "Cette page n'existe pas",
+      "testo": "L'adresse a peut-être changé avec le nouveau site. Vous pouvez repartir de l'accueil ou de la liste des services.",
+      "altro": "<span lang='it'>Pagina non trovata</span> · <span lang='en'>Page not found</span>",
+      "torna": "Retour à l'accueil"
+    }
+  }
+}

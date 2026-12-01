@@ -1,56 +1,34 @@
 # StudioVela49 — sito dell'ing. Natale Lombardo
 
-Sito vetrina in italiano, inglese e francese. HTML, CSS e JavaScript semplici, generati da `build.js` (Node 20, nessuna libreria).
+Sito statico in italiano, inglese e francese: solo pagine HTML, un foglio di stile e immagini.
+Nessun JavaScript, nessun database, nessun modulo. Generato da `build.js` (Node 20, nessuna libreria).
 
-**Anteprima:** https://griveljoseph3-ship-it.github.io/studiovela49/ (non indicizzata da Google finché `anteprima: true`).
+**Anteprima:** https://griveljoseph3-ship-it.github.io/studiovela49/ (non indicizzata da Google).
 
-## Dove sta cosa
+## Il file da modificare: `contenuti/sito.json`
+Contiene **tutti** i testi (nelle tre lingue), telefono, email, indirizzo, orari, numero di iscrizione e le foto.
+- Cambiate solo il testo tra le virgolette; dentro un testo usate « » o “ ” al posto delle virgolette dritte.
+- Se c'è un errore (una virgola dimenticata), `node build.js` dice in che punto.
+- **Foto:** copiate il file in `assets/img/foto/` e scrivete il nome in `foto → <nome> → file`. Se il campo è vuoto compare il riquadro "FOTO DA INSERIRE".
 
-| File | Cosa contiene |
-|---|---|
-| `dati-cliente.js` | Telefono, email, indirizzo, P. IVA, WhatsApp acceso/spento, chiave del modulo, percorso base, vecchi indirizzi |
-| `lingue/it.js`, `en.js`, `fr.js` | **Tutti i testi**, titoli e descrizioni per Google, testi alternativi delle foto |
-| `assets/css/stile.css` | Stile. I colori e le misure sono in cima (token) |
-| `assets/js/sito.js` | Menu, animazioni, modulo, mappa |
-| `assets/img/` | Logo (`logo.svg`), icona, immagine per i social, foto ottimizzate in `foto/` |
-| `build.js` | Il motore che crea il sito in `dist/` |
-| `docs/DESIGN.md` | Design system: palette, caratteri, regole, layout di ogni sezione |
-| `docs/DA-CONFERMARE.md` | Le domande da fare al cliente |
-| `materiale/` | Archivio originale (non si tocca) |
+Gli altri file: `impostazioni.js` (dati tecnici), `build.js` (motore), `assets/css/stile.css` (stile), `docs/` (design, domande al cliente, pannello di modifica).
 
-## Come provarlo sul computer
-
+## Provarlo sul computer
 ```
 node build.js
-npx serve dist        (oppure un qualsiasi server nella cartella dist/)
 ```
-In locale il sito chiede la sottocartella `/studiovela49/`. Per provarlo nella cartella principale: `PERCORSO_BASE="" node build.js`.
+Il sito finito è in `dist/`. In locale chiede la sottocartella `/studiovela49/`; per provarlo nella cartella principale: `PERCORSO_BASE="" node build.js`.
 
-## Come cambiare un testo
+## Pubblicazione
+- **Netlify (consigliato, serve per le protezioni di sicurezza):** collegate il repository; `netlify.toml` fa già tutto (sito nella cartella principale, intestazioni di sicurezza da `_headers`).
+- **GitHub Pages (anteprima):** ogni push su `main` ripubblica tramite `.github/workflows/pages.yml`. GitHub Pages **non** permette le intestazioni di sicurezza.
+- **Aruba / Apache:** caricate il contenuto di `dist/`; `.htaccess` contiene HTTPS obbligatorio, intestazioni di sicurezza e redirect dai vecchi indirizzi `.php`.
 
-1. Apri `lingue/it.js` (poi `en.js` e `fr.js`) e cerca la frase.
-2. Cambia solo quello che sta tra le virgolette.
-3. Salva e fai commit su `main`: il sito si ripubblica da solo in circa un minuto.
+Sul dominio vero: in `impostazioni.js` (o nelle variabili di Netlify) `anteprima: false` / `ANTEPRIMA=false`, così Google può indicizzare.
 
-Per togliere un **[DA CONFERMARE]**: sostituiscilo con il dato vero in tutte e tre le lingue.
-
-## Come si pubblica
-
-- **GitHub Pages (anteprima):** ogni push su `main` avvia `.github/workflows/pages.yml`, che esegue `node build.js` e pubblica `dist/`.
-- **Netlify:** `netlify.toml` genera il sito senza sottocartella (`PERCORSO_BASE=""`). Supporta anche Netlify Forms (`modulo.servizio: "netlify"`).
-- **Hosting Apache (Aruba):** carica il contenuto di `dist/`. C'è già `.htaccess` con i redirect dai vecchi indirizzi `.php`.
-
-### Quando si passa al dominio vero (studiovela49.it)
-In `dati-cliente.js`: `percorsoBase: ""`, `sitoUrl: "https://www.studiovela49.it"`, `anteprima: false`. Poi ricostruisci.
-
-## Modulo preventivo
-
-Senza chiave apre l'email già compilata verso info@studiovela49.it. Per l'invio vero:
-1. Crea una chiave gratuita su https://web3forms.com con l'email che deve ricevere le richieste.
-2. In `dati-cliente.js` → `modulo: { servizio: "web3forms", chiave: "LA-CHIAVE" }`.
-(Per Formspree: `servizio: "formspree"` e come chiave il codice del modulo.)
-
-## Foto
-
-Le foto ottimizzate (AVIF, WebP, JPG in più misure, stesso trattamento colore) si creano con
-`npm i --no-save sharp && node strumenti/ottimizza-foto.js`. Crediti in `materiale/foto-libere/CREDITI.md` e nella pagina "Crediti foto" del sito.
+## Sicurezza in breve
+- Sito statico: niente login, niente database, niente codice sul server, niente moduli.
+- Nessuno script: la Content-Security-Policy vieta qualsiasi JavaScript e qualsiasi risorsa esterna.
+- Intestazioni: CSP, X-Frame-Options DENY, X-Content-Type-Options nosniff, Referrer-Policy, Strict-Transport-Security, Permissions-Policy (in `_headers` e `.htaccess`).
+- Link esterni (WhatsApp, Google Maps, Garante) con `rel="noopener noreferrer"`.
+- Nessuna password o chiave nel codice. Pannello di modifica: vedi `docs/PANNELLO.md`.
